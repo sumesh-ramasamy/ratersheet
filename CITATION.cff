@@ -6,9 +6,18 @@ authors:
   - family-names: "Ramasamy"
     given-names: "Sumesh Bharathi"
 version: 0.1.0
-date-released: 2026-11-27
+date-released: 2026-11-29
 license: MIT
 repository-code: "https://github.com/sumesh-ramasamy/ratersheet"
+url: "https://pypi.org/project/ratersheet/"
+doi: 10.5281/zenodo.24662844
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.24662844
+    description: "All versions of ratersheet (always resolves to the latest)"
+  - type: doi
+    value: 10.5281/zenodo.24662845
+    description: "Version 0.1.0"
 type: software
 keywords:
   - blinded evaluation

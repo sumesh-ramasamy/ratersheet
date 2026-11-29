@@ -1,6 +1,8 @@
 # ratersheet
 
 [![CI](https://github.com/sumesh-ramasamy/ratersheet/actions/workflows/ci.yml/badge.svg)](https://github.com/sumesh-ramasamy/ratersheet/actions/workflows/ci.yml)
+[![PyPI](https://img.shields.io/pypi/v/ratersheet)](https://pypi.org/project/ratersheet/)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24662844.svg)](https://doi.org/10.5281/zenodo.24662844)
 
 ratersheet builds blinded rating spreadsheets for human raters who score texts from several sources, for example language models and a human expert. It assigns the texts to raters in a balanced way, keeps a verifiable key to the sources, checks the sheets that come back, and drafts a methods paragraph.
 
@@ -19,16 +21,16 @@ ratersheet addresses each of these. It cannot address everything that can reveal
 
 ## Install
 
-ratersheet is not on PyPI yet. It needs Python 3.11 or later.
+ratersheet needs Python 3.11 or later.
 
 ```
-pip install git+https://github.com/sumesh-ramasamy/ratersheet
+pip install ratersheet
 ```
 
 With uv:
 
 ```
-uv tool install git+https://github.com/sumesh-ramasamy/ratersheet
+uv tool install ratersheet
 ```
 
 This gives you the `ratersheet` command. `ratersheet init DIR` writes an example `study.toml` and `items.csv` into DIR. It refuses to run if either file already exists.
@@ -397,7 +399,9 @@ It does not show that nobody read the key. Only the study lead can say who had a
 
 See `CITATION.cff`. In plain text:
 
-> Ramasamy, S. B. (2026). ratersheet (version 0.1.0) [Computer software]. https://github.com/sumesh-ramasamy/ratersheet
+> Ramasamy, S. B. (2026). ratersheet (version 0.1.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.24662845
+
+The DOI above is for version 0.1.0. To cite the software whatever its version, use https://doi.org/10.5281/zenodo.24662844, which always points to the latest release.
 
 If you use ratersheet in a study, please open an issue so the study can be listed.
 
